@@ -78,6 +78,7 @@ export const skills: Skills = {
       logo: "/images/teaching/iit_kgp.png",
       bullets: [
         "Coordinated lab sessions for a class of 120 students, overseeing the setup, assessment, and resolution of queries related to assignments",
+        "Set practice problems and conducted viva exams",
       ],
     },
     {
@@ -87,6 +88,17 @@ export const skills: Skills = {
       logo: "/images/teaching/swg.png",
       bullets: [
         "Mentor for 5 junior batch students, offering guidance on academic and personal matters as their first point of contact",
+        "Helped mentees adjust to campus life and navigate academics as they settled into the institute",
+      ],
+    },
+    {
+      role: "Head of Analytics",
+      course: "Business Club, IIT KGP",
+      period: "Jul 2020 - Jun 2021",
+      logo: "/images/teaching/bclub.jpg",
+      bullets: [
+        "Spearheaded development of a data-driven feedback system to improve the learning experience and educational value of knowledge sessions",
+        "Published a module explaining Deep Learning in depth for the KGP community, achieving 2.4x campus outreach",
       ],
     },
     {
@@ -95,6 +107,7 @@ export const skills: Skills = {
       period: "Jul 2019 - Jun 2020",
       logo: "/images/teaching/bclub.jpg",
       bullets: [
+        "Organized the 1st International Edition of Indian Case Challenge, one of Asia's largest case study competitions, with 1,700+ participants",
         "Speaker at biweekly knowledge sessions on machine learning algorithms such as Regression, Clustering, etc.",
       ],
     },

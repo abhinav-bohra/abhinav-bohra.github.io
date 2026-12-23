@@ -2,6 +2,7 @@
 
 import { mlProjects, otherProjects, sdeProjects } from '@/data/projects'
 import { skills } from '@/data/skills'
+import { TintedIcon } from '@/components/ui/TintedIcon'
 import { ArrowUpRight, BookOpen, Briefcase, Code2, Github } from 'lucide-react'
 
 function SectionHeading({
@@ -49,9 +50,9 @@ export default function WorkPage() {
             <article key={project.id} className="rounded-lg border border-neutral-200 bg-neutral-50 p-5 dark:border-sonic-border/70 dark:bg-sonic-canvas">
               <div className="flex items-start gap-4">
                 <div className="grid h-12 w-12 flex-shrink-0 place-items-center rounded-md border border-neutral-200 bg-white dark:border-sonic-border/70 dark:bg-sonic-panel">
-                  <img src={project.logo} alt="" className="max-h-8 max-w-8 object-contain opacity-75 dark:brightness-0 dark:invert dark:opacity-80" />
+                  <TintedIcon src={project.logo} color={project.logoColor} />
                 </div>
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <div className="flex items-start justify-between gap-3">
                     <h3 className="text-base font-semibold leading-6">{project.title}</h3>
                     {project.projectUrl && (
@@ -91,7 +92,7 @@ export default function WorkPage() {
                   <div className="grid h-12 w-12 flex-shrink-0 place-items-center rounded-md border border-neutral-200 bg-white p-2 dark:border-sonic-border/70 dark:bg-sonic-panel">
                     <img src={project.logo} alt="" className="max-h-8 max-w-8 object-contain" />
                   </div>
-                  <div className="min-w-0">
+                  <div className="min-w-0 flex-1">
                     <div className="flex items-start justify-between gap-3">
                       <div>
                         <h3 className="text-base font-semibold leading-6">{project.title}</h3>
@@ -153,14 +154,14 @@ export default function WorkPage() {
           <div className="mt-4 grid gap-4 md:grid-cols-2">
             {skills.teaching.map((item) => (
               <article
-                key={item.course}
+                key={`${item.role}-${item.course}`}
                 className="rounded-lg border border-neutral-200 bg-white p-5 dark:border-sonic-border/70 dark:bg-sonic-panel"
               >
                 <div className="flex items-start gap-4">
                   <div className="grid h-12 w-12 flex-shrink-0 place-items-center rounded-md border border-neutral-200 bg-white dark:border-sonic-border/70 dark:bg-sonic-panel">
-                    <img src={item.logo} alt="" className="max-h-8 max-w-8 object-contain" />
+                    <img src={item.logo} alt={item.course} className={`max-h-8 max-w-8 rounded object-contain${item.logo.includes('iit_kgp') ? ' dark:brightness-0 dark:invert' : ''}`} />
                   </div>
-                  <div className="min-w-0">
+                  <div className="min-w-0 flex-1">
                     <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
                       <div>
                         <h3 className="text-base font-semibold leading-6">{item.role}</h3>
@@ -168,14 +169,16 @@ export default function WorkPage() {
                       </div>
                       <p className="text-xs font-medium text-neutral-500">{item.period}</p>
                     </div>
-                    <ul className="mt-4 space-y-2">
-                      {item.bullets.map((bullet) => (
-                        <li key={bullet} className="flex gap-2 text-sm leading-6 text-neutral-600 dark:text-neutral-400">
-                          <span>•</span>
-                          <span>{bullet}</span>
-                        </li>
-                      ))}
-                    </ul>
+                    {item.bullets.length > 0 && (
+                      <ul className="mt-4 space-y-2">
+                        {item.bullets.map((bullet) => (
+                          <li key={bullet} className="flex gap-2 text-sm leading-6 text-neutral-600 dark:text-neutral-400">
+                            <span>•</span>
+                            <span>{bullet}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 </div>
               </article>

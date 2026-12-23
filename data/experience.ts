@@ -9,6 +9,7 @@ export interface Experience {
   endDate: string;
   project: string;
   bullets: string[];
+  publication?: { venue: string; url: string };
   tags: string[];
 }
 
@@ -33,7 +34,7 @@ export const experiences: Experience[] = [
     id: "ibm",
     company: "IBM Research AI",
     logo: "/images/experiences/ibmai.png",
-    role: "Research Intern",
+    role: "Global Research Mentee",
     team: "IBM AI for Business Process Automation",
     location: "Bangalore",
     startDate: "Dec 2021",
@@ -48,7 +49,7 @@ export const experiences: Experience[] = [
     id: "adobe",
     company: "Adobe Inc.",
     logo: "/images/experiences/adobe.svg",
-    role: "Research Intern",
+    role: "AI Research Intern",
     team: "Big Data Experience Lab",
     location: "Bangalore",
     startDate: "May 2021",
@@ -58,15 +59,15 @@ export const experiences: Experience[] = [
       "Developed a machine learning-based framework for automated document generation from a collection of procedural videos",
       "Eased the task of making multimedia accessible through automation in conversion to alternate presentation modes",
       "Established the utility of this work via empirical and qualitative evaluations",
-      "Published at ACM IUI 2022 — https://dl.acm.org/doi/abs/10.1145/3490100.3516460",
     ],
+    publication: { venue: "ACM IUI 2022", url: "https://dl.acm.org/doi/abs/10.1145/3490100.3516460" },
     tags: ["Python", "PyTorch", "OpenCV", "Transformers"],
   },
   {
     id: "philips",
     company: "Philips India Ltd.",
     logo: "/images/experiences/philips.svg",
-    role: "Software Development Intern",
+    role: "ML Engineer Intern",
     team: "Philips Innovation Campus",
     location: "Bangalore",
     startDate: "Apr 2020",
@@ -83,7 +84,7 @@ export const experiences: Experience[] = [
     id: "iima",
     company: "Indian Institute of Management, Ahmedabad",
     logo: "/images/experiences/iima.svg",
-    role: "Research Intern",
+    role: "Machine Learning Intern",
     team: "Department of Production and Quantitative Methods",
     location: "Ahmedabad",
     startDate: "May 2019",

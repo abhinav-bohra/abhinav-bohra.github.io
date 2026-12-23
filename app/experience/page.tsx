@@ -81,6 +81,19 @@ export default function ExperiencePage() {
                             <span>{bullet}</span>
                           </li>
                         ))}
+                        {exp.publication && (
+                          <li className="flex gap-2 text-sm leading-6 text-neutral-600 dark:text-neutral-400">
+                            <Check className="mt-1 h-4 w-4 flex-shrink-0 text-neutral-400" />
+                            <a
+                              href={exp.publication.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="cursor-default"
+                            >
+                              Published at {exp.publication.venue}
+                            </a>
+                          </li>
+                        )}
                       </ul>
                       <div className="mt-4 flex flex-wrap gap-2">
                         {exp.tags.map((tag) => (
