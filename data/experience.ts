@@ -25,10 +25,10 @@ export const experiences: Experience[] = [
     endDate: "Jul 2022",
     project: "Traffic Quality for Sponsored Ads",
     bullets: [
-      "Building ML & DL algorithms for detecting advanced robotic behaviors to safeguard Amazon advertisers in an ever-evolving fraud landscape",
-      "Developed DNN based crawler bot detection model with 11.9% improved robotic coverage and 4.9% higher Impression IVR",
+      "Built ML & DL algorithms for detecting advanced robotic behaviors to safeguard Amazon advertisers in an ever-evolving fraud landscape",
+      "Developed a DNN-based crawler bot detection model with 11.9% improved robotic coverage and 4.9% higher Impression IVR",
     ],
-    tags: ["Python", "Spark", "PySpark", "Tensorflow"],
+    tags: ["Python", "Spark", "PySpark", "TensorFlow"],
   },
   {
     id: "ibm",
@@ -94,6 +94,6 @@ export const experiences: Experience[] = [
       "Implemented an unsupervised, graph-based topic modeling algorithm to extract topic-specific articles from the news feed",
       "Successfully extracted 1,000+ articles from the CNN DailyMail dataset",
     ],
-    tags: ["Python", "Numpy", "NLTK", "Pandas", "Networkx"],
+    tags: ["Python", "NumPy", "NLTK", "Pandas", "NetworkX"],
   },
 ];

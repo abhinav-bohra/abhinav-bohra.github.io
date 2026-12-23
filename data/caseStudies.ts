@@ -12,7 +12,7 @@ export const caseStudies: CaseStudy[] = [
     id: "technice",
     title: "Corporate Module Case Challenge, IIT Guwahati",
     award: "Silver Medalist",
-    date: "Sept 2019",
+    date: "Sep 2019",
     bullets: [
       "Analyzed competitive positioning of Sanofi Aventis in Indian Pharma space",
       "Assessed growth opportunities in untapped Indian rural Pharma market",
@@ -43,7 +43,7 @@ export const caseStudies: CaseStudy[] = [
   {
     id: "mmr",
     title: "Marketing & Market Research",
-    date: "April 2022",
+    date: "Apr 2022",
     bullets: [],
     pdfFile: "/files/MMR-Team_18.pdf",
   },

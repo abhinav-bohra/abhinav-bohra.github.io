@@ -33,7 +33,7 @@ export const skills: Skills = {
   },
   libraries: {
     proficient: [
-      "Numpy",
+      "NumPy",
       "Pandas",
       "Keras",
       "PyTorch",
@@ -56,8 +56,8 @@ export const skills: Skills = {
   achievements: [
     "Secured Department Change to 'Computer Science & Engineering' with Institute Rank 12 among 1465 students (Top 1%) in first year",
     "Recipient of Sunil Kanti Dant Memorial Award for excellence in 'English for Communication'",
-    "Achieved Global Rank 12 in CodeChef Starters Challenge Sept 2021",
-    "Achieved Rank 148/20,785 in Sept Long Challenge 2021 (Username: abohra)",
+    "Achieved Global Rank 12 in CodeChef Starters Challenge Sep 2021",
+    "Achieved Rank 148/20,785 in Sep Long Challenge 2021 (Username: abohra)",
     "Silver Medalist in Facebook Hack Coding Challenge 2021",
   ],
   teaching: [

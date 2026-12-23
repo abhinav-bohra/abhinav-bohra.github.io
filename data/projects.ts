@@ -48,7 +48,7 @@ export const mlProjects: MLProject[] = [
     startDate: "Apr 2022",
     endDate: "Jul 2022",
     description:
-      "Created ECTSum dataset using Earnings Call Transcripts of publicly traded companies. Benchmarked with BigBird, SummaRuNNer, Longformer. Proposed FinBERT-T5 paraphraser with 13.3% ROUGE-2 gain and 8.5% less factual hallucination.",
+      "Created the ECTSum dataset using Earnings Call Transcripts of publicly traded companies. Benchmarked with BigBird, SummaRuNNer, Longformer. Proposed FinBERT-T5 paraphraser with 13.3% ROUGE-2 gain and 8.5% fewer factual hallucinations.",
     publication: { venue: "EMNLP 2022 (Main Conference) - In association with Goldman Sachs", url: "https://arxiv.org/abs/2210.12467" },
     projectUrl: "https://github.com/rajdeep345/ECTSum",
     tags: ["Python", "PyTorch", "CUDA"],
@@ -63,7 +63,7 @@ export const mlProjects: MLProject[] = [
     startDate: "Aug 2022",
     endDate: "Nov 2022",
     description:
-      "Explored GAN architecture for generating playable Super Mario game levels. Compared latent space search techniques to optimise GAN inputs.",
+      "Explored GAN architecture for generating playable Super Mario game levels. Compared latent space search techniques to optimize GAN inputs.",
     projectUrl: "https://github.com/abhinav-bohra/VGL-GAN",
     paperUrl: "https://github.com/abhinav-bohra/VGL-GAN/blob/main/Docs/VGL%20GAN%20Paper.pdf",
     tags: ["Python", "Java", "Bash"],
@@ -92,7 +92,7 @@ export const mlProjects: MLProject[] = [
     startDate: "Jan 2022",
     endDate: "Apr 2022",
     description:
-      "Used mBERT and XLM for article similarity prediction. Sentence Transformer + cosine similarity approach. Ranked 19th in SemEval 2022 Task 8 Leaderboard with Pearson correlation 0.721.",
+      "Used mBERT and XLM for article similarity prediction. Sentence Transformer + cosine similarity approach. Ranked 19th on the SemEval 2022 Task 8 leaderboard with Pearson correlation 0.721.",
     projectUrl: "https://github.com/abhinav-bohra/Multilingual-News-Article-Similarity",
     tags: ["Python", "PyTorch", "CUDA"],
   },
@@ -106,9 +106,9 @@ export const mlProjects: MLProject[] = [
     startDate: "Dec 2021",
     endDate: "Apr 2022",
     description:
-      "Two novel approaches for ACOS task: entailment-based category classification and paraphrase modeling paradigm. Reported new state-of-the-art results in both in-domain and cross-domain settings.",
+      "Two novel approaches for the ACOS task: entailment-based category classification and paraphrase modeling paradigm. Reported new state-of-the-art results in both in-domain and cross-domain settings.",
     projectUrl: "https://github.com/abhinav-bohra/EFL-ACOS",
-    tags: ["Python", "PyTorch", "Paddle-NLP", "CUDA"],
+    tags: ["Python", "PyTorch", "PaddleNLP", "CUDA"],
   },
   {
     id: "acos-generative",
@@ -136,7 +136,7 @@ export const mlProjects: MLProject[] = [
     description:
       "Implementation of multi-task ensemble framework combining CNN, LSTM, GRU and hand-crafted features for emotion, sentiment, and intensity prediction. 5.2% accuracy increase and +0.33 Pearson correlation on emotion tasks.",
     projectUrl: "https://github.com/abhinav-bohra/Emotional-Analysis-Multitasking-Framework",
-    tags: ["Python", "Keras", "Tensorflow"],
+    tags: ["Python", "Keras", "TensorFlow"],
   },
   {
     id: "stock-sentiment",
@@ -199,12 +199,12 @@ export const sdeProjects: SDEProject[] = [
       "that_img10.png",
     ],
     advisor: "Prof. Manjira Sinha, Centre for Educational Technology, IIT Kharagpur",
-    startDate: "Sept 2020",
+    startDate: "Sep 2020",
     endDate: "Nov 2020",
     description:
       "Online learning platform for inclusive education. Provides live transcription/subtitles during classes and speech pace assistance for hearing-impaired users.",
     projectUrl: "https://github.com/abhinav-bohra/THAT",
-    tags: ["Python", "Python-Flask", "JavaScript", "MySQLite", "HTML5", "CSS"],
+    tags: ["Python", "Python-Flask", "JavaScript", "SQLite", "HTML5", "CSS"],
   },
   {
     id: "growfast",
@@ -226,7 +226,7 @@ export const otherProjects: OtherProject[] = [
     title: "PrivML",
     subtitle: "Implementation of privacy-preserving SVM with partial homomorphic encryption",
     image: "ppml.png",
-    tags: ["Python", "Pandas", "Numpy"],
+    tags: ["Python", "Pandas", "NumPy"],
     github: "https://github.com/abhinav-bohra/Privacy-Preserving-ML",
   },
   {
@@ -254,14 +254,14 @@ export const otherProjects: OtherProject[] = [
     title: "Decision Trees",
     subtitle: "Implementation of Decision Trees using ID3 algo without any off-the-shelf library",
     image: "dt.png",
-    tags: ["Python", "Pandas", "Numpy"],
+    tags: ["Python", "Pandas", "NumPy"],
     github: "https://github.com/abhinav-bohra/DecisionTrees",
   },
   {
     title: "Naive Bayes",
     subtitle: "Implementation of Gaussian & Multinomial Bayes Classifier without any off-the-shelf library",
     image: "nb.png",
-    tags: ["Python", "Pandas", "Numpy"],
+    tags: ["Python", "Pandas", "NumPy"],
     github: "https://github.com/abhinav-bohra/NaiveBayes",
   },
   {

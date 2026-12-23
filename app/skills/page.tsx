@@ -54,7 +54,7 @@ export default function SkillsPage() {
       <div className="section-frame-inner mx-auto max-w-6xl [--frame-pb:4rem] [--frame-pt:4rem] md:[--frame-pb:6rem] md:[--frame-pt:6rem]">
         <SectionHeading eyebrow="Skills" title="Tools I have worked with">
           <p>
-            Programming languages, libraries, and frameworks I have dabbled with.
+            Programming languages, libraries, and frameworks I have dabbled in.
           </p>
         </SectionHeading>
 
