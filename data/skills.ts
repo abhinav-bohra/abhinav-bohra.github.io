@@ -107,7 +107,7 @@ export const skills: Skills = {
       period: "Jul 2019 - Jun 2020",
       logo: "/images/teaching/bclub.jpg",
       bullets: [
-        "Organized the 1st International Edition of Indian Case Challenge, one of Asia's largest case study competitions, with 1,700+ participants",
+        "Organized the 1st International Edition of Indian Case Challenge, Asia's largest case study competition, with 1,700+ participants",
         "Speaker at biweekly knowledge sessions on machine learning algorithms such as Regression, Clustering, etc.",
       ],
     },

@@ -93,7 +93,7 @@ export const mlProjects: MLProject[] = [
     endDate: "Apr 2022",
     description:
       "Used mBERT and XLM for article similarity prediction. Sentence Transformer + cosine similarity approach. Ranked 19th in SemEval 2022 Task 8 Leaderboard with Pearson correlation 0.721.",
-    projectUrl: "https://github.com/abhinav-bohra/NLP_Shared_Task_2022",
+    projectUrl: "https://github.com/abhinav-bohra/Multilingual-News-Article-Similarity",
     tags: ["Python", "PyTorch", "CUDA"],
   },
   {
@@ -161,7 +161,7 @@ export const sdeProjects: SDEProject[] = [
     logo: "/images/sde-projects/have_logo.png",
     images: ["have_img3.png", "have_img2.png", "have_img1.png", "have_img4.png", "have_img5.png"],
     advisor: "Prof. Shamik Sural, Dept. of CSE, IIT Kharagpur",
-    startDate: "Jan 2021",
+    startDate: "Feb 2021",
     endDate: "Apr 2021",
     description:
       "Social eCommerce platform with 'Team Purchase' concept where bulk buying reduces per-unit cost. Users form groups to share reduced prices.",
@@ -213,7 +213,7 @@ export const sdeProjects: SDEProject[] = [
     images: ["gf_img1.png", "gf_img2.png", "gf_img3.png", "gf_img4.png", "gf_img5.png"],
     advisor: "Prof. Sudip Misra, Dept. of CSE, IIT Kharagpur",
     startDate: "Jan 2020",
-    endDate: "May 2020",
+    endDate: "Apr 2020",
     description:
       "Integrated management tool and Employee-HR portal for top-level management to handle HR activities and internal tasks.",
     projectUrl: "https://github.com/abhinav-bohra/GrowFast",
