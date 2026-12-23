@@ -63,7 +63,7 @@ export const mlProjects: MLProject[] = [
     startDate: "Aug 2022",
     endDate: "Nov 2022",
     description:
-      "Explored GAN architecture for generating playable Super Mario game levels. Compared latent space search techniques to optimize GAN inputs.",
+      "Explored a GAN architecture for generating playable Super Mario game levels. Compared latent space search techniques to optimize GAN inputs.",
     projectUrl: "https://github.com/abhinav-bohra/VGL-GAN",
     paperUrl: "https://github.com/abhinav-bohra/VGL-GAN/blob/main/Docs/VGL%20GAN%20Paper.pdf",
     tags: ["Python", "Java", "Bash"],
@@ -252,7 +252,7 @@ export const otherProjects: OtherProject[] = [
   },
   {
     title: "Decision Trees",
-    subtitle: "Implementation of Decision Trees using ID3 algo without any off-the-shelf library",
+    subtitle: "Implementation of Decision Trees using the ID3 algorithm without any off-the-shelf library",
     image: "dt.png",
     tags: ["Python", "Pandas", "NumPy"],
     github: "https://github.com/abhinav-bohra/DecisionTrees",
@@ -287,7 +287,7 @@ export const otherProjects: OtherProject[] = [
   },
   {
     title: "Command Line Interpreter",
-    subtitle: "A rudimentary command-line running on Linux OS",
+    subtitle: "A rudimentary command-line interpreter running on Linux",
     image: "cmdline.png",
     tags: ["C++", "Linux", "Shell"],
     github: "https://github.com/abhinav-bohra/Rudimentary-command-line-interpreter",
@@ -322,7 +322,7 @@ export const otherProjects: OtherProject[] = [
   },
   {
     title: "Ford Fulkerson",
-    subtitle: "A method for computing maximum flow in a network using Edmonds-Karp algorithm",
+    subtitle: "A method for computing maximum flow in a network using the Edmonds-Karp algorithm",
     image: "ff.png",
     tags: ["C"],
     github: "https://github.com/abhinav-bohra/Ford-Fulkerson-Algorithm",
